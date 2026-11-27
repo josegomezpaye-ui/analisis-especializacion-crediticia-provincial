@@ -47,7 +47,7 @@ El indicador mide composición relativa del crédito, no el volumen absoluto de 
 - `01_exploracion.sql`: exploración inicial de los datos.
 - `02_inspeccion_periodo.sql`: inspección de los registros del período más reciente.
 - `03_indice_especializacion.sql`: cálculo del índice de especialización y ranking provincial.
-- `resultados_especializacion.csv`: resultados de la consulta principal.
+- `resultados_03_especializacion.csv.`: resultados de la consulta principal.
 
 ## Alcance y limitaciones
 
