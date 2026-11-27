@@ -47,11 +47,25 @@ El indicador mide composición relativa del crédito, no el volumen absoluto de 
 - `01_exploracion.sql`: exploración inicial de los datos.
 - `02_inspeccion_periodo.sql`: inspección de los registros del período más reciente.
 - `03_indice_especializacion.sql`: cálculo del índice de especialización y ranking provincial.
-- `resultados_03_especializacion.csv.`: resultados de la consulta principal.
+- `resultado_03_especializacion.csv.`: resultado de la consulta principal.
 
 ## Alcance y limitaciones
 
 El análisis se basa en los sectores seleccionados y en el período disponible en la base utilizada. El índice permite comparar la composición relativa del crédito entre provincias, pero por sí solo no permite concluir sobre rentabilidad, riesgo crediticio, demanda potencial ni oportunidades comerciales.
+
+## Principales resultados y conclusión
+
+El análisis identificó diferencias en la composición relativa del crédito bancario entre las provincias argentinas.
+
+Entre los resultados destacados:
+
+- **Catamarca – Construcción:** índice de especialización de **5,33**. El sector representa el **19,03%** del crédito seleccionado provincial, frente al **3,57%** nacional.
+- **Santa Cruz – Servicios:** índice de especialización de **2,34**, lo que indica que la participación relativa de los servicios en el crédito provincial es más del doble de la referencia nacional.
+- **Salta – Producción primaria:** índice de especialización de **1,87**, con una participación relativa superior a la nacional.
+
+Estos resultados muestran que determinadas actividades tienen un peso relativo mayor en algunas provincias que en la estructura nacional. El índice permite identificar estas diferencias sin que el tamaño económico de cada jurisdicción domine la comparación.
+
+En conclusión, el análisis funciona como una herramienta exploratoria para describir la composición del financiamiento provincial. Una especialización relativa elevada no implica necesariamente mayor volumen de crédito, demanda insatisfecha ni menor riesgo crediticio.
 
 ## Autor
 
